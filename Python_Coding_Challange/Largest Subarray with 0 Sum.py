@@ -2,6 +2,14 @@
 https://www.geeksforgeeks.org/problems/largest-subarray-with-0-sum/1
 '''
 
+'''
+For Problme Related to Largest Subarray with 0 Sum,K Sum, etc.
+Use below Method.
+Prefix Sum 
+Hash Map to store prefix sums and their first occurrence index
+Time Complexity: O(n)
+Space Complexity: O(n)
+'''
 #########################################################################################
 
 class Solution:
