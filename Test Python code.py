@@ -1,23 +1,19 @@
-nums = [1,2]
-candidate = None
-count = 0
-m = len(nums)
-if m >= 3:
-    n = len(nums)//3
-else:
-    n = 1
-arr = []
-for i in range(len(nums)):
-    if count == 0:
-        candidate = nums[i]
-        count = 1
+nums = [1,2,5,9]
+threshold = 5
+
+
+i = 1
+j = threshold
+result = float('inf')
+while i <= j:
+    mid = (i+j)//2
+    total = 0
+    for val in nums:
+        total = total + (val + mid - 1//mid)
+
+    if total <= threshold:
+        result = min(result,total)
+        j = mid - 1
     else:
-        if candidate == nums[i]:
-            count += 1
-        else:
-            count -= 1
-    if count == n:
-        if candidate not in arr:
-            arr.append(candidate)
-    
-print(arr)
+        i = mid + 1
+print(result)
